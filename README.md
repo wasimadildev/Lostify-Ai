@@ -1,4 +1,4 @@
-# Lostify AI
+<img width="960" height="471" alt="image" src="https://github.com/user-attachments/assets/c4af1bde-eafd-4e87-a2d9-bc918072f8fb" /># Lostify AI
 
 Lostify AI is an educational lost-and-found search system built in small, testable milestones. It uses CLIP to place images and text in a shared embedding space, then ranks known cases with cosine similarity or a FAISS inner-product index.
 
@@ -98,3 +98,12 @@ The first CLIP run downloads model files and requires a working Python environme
 6. Record the metric change and the reason for the next experiment.
 
 The project is a learning assistant for the FYP journey when every experiment leaves behind both code and an explanation of what was learned.
+## 🎨 Design
+
+UI/UX designs for Lostify AI were created in Figma:
+
+https://www.figma.com/design/YAipwFveHLZ95Qa5NKyk34/Untitled?node-id=0-1&t=aQkto9bexFOCSSUx-1
+### My Contributions
+- Designed the onboarding screens
+- Created the app logo and color palette
+- Built the prototype for the main flow
